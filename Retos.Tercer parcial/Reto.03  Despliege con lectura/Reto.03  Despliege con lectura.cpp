@@ -1,3 +1,7 @@
+// UPT Universidad politécnica de Tulancingo.
+//Programación Estructurada.
+//Arturo Negrete Medellín. 
+//Eric González Amador.
 #include "despliegue.h"
 
 int main(void) {
