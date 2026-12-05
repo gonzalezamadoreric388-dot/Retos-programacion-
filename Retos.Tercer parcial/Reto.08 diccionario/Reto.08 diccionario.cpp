@@ -1,3 +1,8 @@
+// UPT Universidad politécnica de Tulancingo.
+//Programación Estructurada.
+//Arturo Negrete Medellín. 
+//Eric González Amador.
+
 #include "conPalabras.h"
 
 int main() {
